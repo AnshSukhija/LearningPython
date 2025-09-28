@@ -1,0 +1,10 @@
+a=float(input("Enter the value of 1st number:"))
+b=float(input("Enter the value of 2nd number:"))
+print("Addition:",a+b)
+print("Subtraction:",a-b)
+print("Multiplication:",a*b)
+print("Devision:",a/b)
+print("Remainder:",a%b)
+print("Floor division:",a//b)
+print("Power:",a**b)
+
